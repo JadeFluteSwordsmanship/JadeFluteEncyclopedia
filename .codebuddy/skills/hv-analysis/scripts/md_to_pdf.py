@@ -793,7 +793,7 @@ def md_to_html(
 
     cover = f"""
 <section class="cover">
-  <div class="cover-brand">玉箫百科 YUXIAO</div>
+  <div class="cover-brand">玉箫百科 JADE FLUTE</div>
   <div class="cover-kicker">HORIZONTAL · VERTICAL ANALYSIS</div>
   <hr class="cover-rule">
   <h1>{html_lib.escape(title)}</h1>

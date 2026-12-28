@@ -6,7 +6,7 @@
 
 ## Design Read
 
-Reading this as: editorial long-form research report for analysts, with a quiet publication language, leaning toward native CSS + Yuxiao ink/celadon identity.
+Reading this as: editorial long-form research report for analysts, with a quiet publication language, leaning toward native CSS + JadeFlute ink/celadon identity.
 
 这是长文阅读页，不是落地页、不是仪表盘。不要套 SaaS hero / 三列功能卡 / 信任 logo 墙。
 
