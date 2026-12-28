@@ -1,4 +1,4 @@
-# 玉笛百科执行入口
+# 玉箫百科执行入口
 
 读取仓库根 `AGENTS.md`，遵循目录、研究分流与项目交付约定。技能规范来源统一为 `.claude/skills/`；`.cursor/skills` 和 `.workbuddy/skills` 是指向此目录的相对软链接。
 

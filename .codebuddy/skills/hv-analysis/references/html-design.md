@@ -6,7 +6,7 @@
 
 ## Design Read
 
-Reading this as: editorial long-form research report for analysts, with a quiet publication language, leaning toward native CSS + JadeFlute ink/celadon identity.
+Reading this as: editorial long-form research report for analysts, with a quiet publication language, leaning toward native CSS + Yuxiao ink/celadon identity.
 
 这是长文阅读页，不是落地页、不是仪表盘。不要套 SaaS hero / 三列功能卡 / 信任 logo 墙。
 
@@ -20,7 +20,7 @@ Reading this as: editorial long-form research report for analysts, with a quiet 
 
 ## 品牌与调色
 
-玉笛百科：墨蓝底、玉色强调。网页侧去掉 PDF 封面那路暖金/米纸，避免做成「beige + brass」工艺品风。
+玉箫百科：墨蓝底、玉色强调。网页侧去掉 PDF 封面那路暖金/米纸，避免做成「beige + brass」工艺品风。
 
 **浅色（默认阅读）**
 
@@ -54,7 +54,7 @@ Reading this as: editorial long-form research report for analysts, with a quiet 
 5. 「剧本」小节做成三种色温卡片（乐观 / 基准 / 风险），布局仍是单栏，不是三列均分功能卡
 6. 表格外层横滑，表头墨底，行间只保留底边
 7. 来源区降字号、链接可点
-8. 页脚：玉笛百科 + 横纵分析法，不要版本号
+8. 页脚：玉箫百科 + 横纵分析法，不要版本号
 
 ## 动效与状态
 

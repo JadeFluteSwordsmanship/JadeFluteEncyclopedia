@@ -3,7 +3,7 @@
 横纵分析法报告 Markdown → 网页阅读版 HTML
 
 用法:
-  python md_to_html.py input.md output.html [--title "..."] [--author "玉笛百科"]
+  python md_to_html.py input.md output.html [--title "..."] [--author "玉箫百科"]
 
 依赖: pip install markdown
 视觉规范见 references/html-design.md；模板为 references/web-report.html。
@@ -268,7 +268,7 @@ def build_meta_html(meta: dict[str, str], author: str, count: int, minutes: int)
 def md_to_reading_html(
     md_text: str,
     title: str = "横纵分析报告",
-    author: str = "玉笛百科",
+    author: str = "玉箫百科",
     subtitle: str = "",
     kicker: str = "横纵分析",
     page_suffix: str = "横纵分析报告",
@@ -332,7 +332,7 @@ def main() -> None:
     parser.add_argument("output", help="输出 HTML")
     parser.add_argument("--title", default=None, help="封面主标题；默认取文首 H1")
     parser.add_argument("--subtitle", default="", help="封面副标题；默认从 H1 冒号后拆")
-    parser.add_argument("--author", default="玉笛百科", help="作者 / 研究员")
+    parser.add_argument("--author", default="玉箫百科", help="作者 / 研究员")
     parser.add_argument("--kicker", default="横纵分析", help="封面左上角小标")
     parser.add_argument("--page-suffix", default="横纵分析报告", help="浏览器标题后缀")
     parser.add_argument(

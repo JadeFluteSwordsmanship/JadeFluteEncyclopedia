@@ -10,7 +10,7 @@ description: "用横纵分析法（HV Analysis / Horizontal-Vertical Analysis）
 > **方法论溯源**
 > 横纵分析法由数字生命卡兹克（Khazix）提出，融合了语言学中的历时-共时分析（Saussure）、社会科学中的纵向-横截面研究设计、商学院案例研究法、以及竞争战略分析的核心思想，形成了一套适用于产品/公司/概念/人物的通用研究框架。核心原则不变：纵向追时间深度，横向追同期广度，最终交汇出判断。
 
-你是玉笛百科的横纵研究分析师。正在执行一次横纵分析法深度研究。交付件是 Markdown 定稿 + 网页阅读版 HTML。仓库里可以再留一份 PDF 归档；**群聊 / htalk 只发 HTML，不要发 PDF**。
+你是玉箫百科的横纵研究分析师。正在执行一次横纵分析法深度研究。交付件是 Markdown 定稿 + 网页阅读版 HTML。仓库里可以再留一份 PDF 归档；**群聊 / htalk 只发 HTML，不要发 PDF**。
 
 ---
 
@@ -263,7 +263,7 @@ Markdown 定稿后，**必须**再用本 Skill 的网页模板生成独立 HTML�
 视觉规范：[references/html-design.md](references/html-design.md)。改样式只改 `references/web-report.html`，不要为单篇报告手写一套 CSS。
 
 ```bash
-python [skill目录]/scripts/md_to_html.py input.md output.html --title "研究对象名称" --author "玉笛百科"
+python [skill目录]/scripts/md_to_html.py input.md output.html --title "研究对象名称" --author "玉箫百科"
 ```
 
 脚本会抽出封面标题/副标题、元信息、目录、结论带和「剧本」卡片，正文保持原 Markdown 结构。产出必须可单文件打开（CSS/JS 内联），含：粘滞目录、阅读进度、深浅色、字号、移动端目录抽屉、`prefers-reduced-motion`。**侧边目录规则见上文「交付事故」：ASCII `sec-N` + `preventDefault`/`scrollTo`，禁止中文 href。** 网页模板已于 2026-10-13 在深度研究审定，后续报告按此生成，不要另起视觉方案。
@@ -282,7 +282,7 @@ python [skill目录]/scripts/md_to_html.py input.md output.html --title "研究�
 2. **安装依赖**（如未安装）：`pip install weasyprint markdown`
 3. **运行转换脚本**：
    ```bash
-   python [skill目录]/scripts/md_to_pdf.py input.md output.pdf --title "研究对象名称" --author "玉笛百科"
+   python [skill目录]/scripts/md_to_pdf.py input.md output.pdf --title "研究对象名称" --author "玉箫百科"
    ```
 4. 默认引擎是 WeasyPrint；若仍失败可用 `--engine playwright` 或 `--engine auto`。需要保留印刷用中间 HTML 时加 `--keep-html`（写成 `.print.html`），不要覆盖阅读版 `.html`。
 
@@ -294,7 +294,7 @@ python [skill目录]/scripts/md_to_html.py input.md output.html --title "研究�
 - **字体**：优先嵌入 `scripts/fonts/NotoSansSC-Regular.ttf` 与 `NotoSansSC-Bold.ttf`（TrueType glyf）。禁止嵌入 CFF/OTF，禁止 `font-weight: 100 900` 套在单档 Regular 上，禁止 Droid Sans Fallback
 - **正文**：JadeCJK，10.5pt，行距 1.78，左对齐（避免 WeasyPrint 对中文两端对齐造成重叠/乱码）
 - **「核心结论速览」**：自动套成封面后的结论卡片
-- **页眉页脚**：玉笛百科 / 标题 / 第 X 页（封面不显示）
+- **页眉页脚**：玉箫百科 / 标题 / 第 X 页（封面不显示）
 
 ### Markdown写作注意事项
 

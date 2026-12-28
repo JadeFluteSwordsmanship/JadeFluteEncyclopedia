@@ -3,7 +3,7 @@
 横纵分析法报告 Markdown → PDF
 
 用法:
-  python md_to_pdf.py input.md output.pdf [--title "..."] [--author "玉笛百科"]
+  python md_to_pdf.py input.md output.pdf [--title "..."] [--author "玉箫百科"]
 
 依赖: pip install weasyprint markdown
 中文乱码根因（两层）：
@@ -340,7 +340,7 @@ html { font-size: 10.5pt; }
     margin: 22mm 18mm 20mm 18mm;
 
     @top-left {
-        content: "玉笛百科";
+        content: "玉箫百科";
         font-family: "JadeCJK", sans-serif;
         font-size: 8pt;
         color: #8a969e;
@@ -752,7 +752,7 @@ def collect_toc(body: str) -> tuple[str, str]:
 def md_to_html(
     md_text: str,
     title: str = "横纵分析报告",
-    author: str = "玉笛百科",
+    author: str = "玉箫百科",
     subtitle: str = "横纵分析法深度研究报告",
     meta: dict[str, str] | None = None,
     cjk_regular: Path | None = None,
@@ -793,7 +793,7 @@ def md_to_html(
 
     cover = f"""
 <section class="cover">
-  <div class="cover-brand">玉笛百科 JADE FLUTE</div>
+  <div class="cover-brand">玉箫百科 YUXIAO</div>
   <div class="cover-kicker">HORIZONTAL · VERTICAL ANALYSIS</div>
   <hr class="cover-rule">
   <h1>{html_lib.escape(title)}</h1>
@@ -870,7 +870,7 @@ def main() -> None:
     parser.add_argument("input", help="输入 Markdown")
     parser.add_argument("output", help="输出 PDF")
     parser.add_argument("--title", default=None, help="报告标题")
-    parser.add_argument("--author", default="玉笛百科", help="作者 / 研究员")
+    parser.add_argument("--author", default="玉箫百科", help="作者 / 研究员")
     parser.add_argument("--subtitle", default="横纵分析法深度研究报告")
     parser.add_argument(
         "--engine",
